@@ -1,0 +1,575 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\ProyectosNet\\AsistenteIA\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{FE979C79-0ABB-C8F8-ED58-26CCBB3A7C32}|src\\AsistenteIA.Infrastructure\\AsistenteIA.Infrastructure.csproj|c:\\proyectosnet\\asistenteia\\src\\asistenteia.infrastructure\\services\\chatservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FE979C79-0ABB-C8F8-ED58-26CCBB3A7C32}|src\\AsistenteIA.Infrastructure\\AsistenteIA.Infrastructure.csproj|solutionrelative:src\\asistenteia.infrastructure\\services\\chatservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3708FA7B-F987-5BE7-C16F-E51BD516EE84}|src\\AsistenteIA.Api\\AsistenteIA.Api.csproj|c:\\proyectosnet\\asistenteia\\src\\asistenteia.api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{3708FA7B-F987-5BE7-C16F-E51BD516EE84}|src\\AsistenteIA.Api\\AsistenteIA.Api.csproj|solutionrelative:src\\asistenteia.api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FE979C79-0ABB-C8F8-ED58-26CCBB3A7C32}|src\\AsistenteIA.Infrastructure\\AsistenteIA.Infrastructure.csproj|c:\\proyectosnet\\asistenteia\\src\\asistenteia.infrastructure\\services\\texttosqlservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FE979C79-0ABB-C8F8-ED58-26CCBB3A7C32}|src\\AsistenteIA.Infrastructure\\AsistenteIA.Infrastructure.csproj|solutionrelative:src\\asistenteia.infrastructure\\services\\texttosqlservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3708FA7B-F987-5BE7-C16F-E51BD516EE84}|src\\AsistenteIA.Api\\AsistenteIA.Api.csproj|c:\\proyectosnet\\asistenteia\\src\\asistenteia.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3708FA7B-F987-5BE7-C16F-E51BD516EE84}|src\\AsistenteIA.Api\\AsistenteIA.Api.csproj|solutionrelative:src\\asistenteia.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3708FA7B-F987-5BE7-C16F-E51BD516EE84}|src\\AsistenteIA.Api\\AsistenteIA.Api.csproj|c:\\proyectosnet\\asistenteia\\src\\asistenteia.api\\ollamawarmupservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3708FA7B-F987-5BE7-C16F-E51BD516EE84}|src\\AsistenteIA.Api\\AsistenteIA.Api.csproj|solutionrelative:src\\asistenteia.api\\ollamawarmupservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{002305E3-E14A-F248-D4FD-02F752D02495}|src\\AsistenteIA.Application\\AsistenteIA.Application.csproj|c:\\proyectosnet\\asistenteia\\src\\asistenteia.application\\services\\iollamaclient.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{002305E3-E14A-F248-D4FD-02F752D02495}|src\\AsistenteIA.Application\\AsistenteIA.Application.csproj|solutionrelative:src\\asistenteia.application\\services\\iollamaclient.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FE979C79-0ABB-C8F8-ED58-26CCBB3A7C32}|src\\AsistenteIA.Infrastructure\\AsistenteIA.Infrastructure.csproj|c:\\proyectosnet\\asistenteia\\src\\asistenteia.infrastructure\\externalservices\\ollamaclient.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FE979C79-0ABB-C8F8-ED58-26CCBB3A7C32}|src\\AsistenteIA.Infrastructure\\AsistenteIA.Infrastructure.csproj|solutionrelative:src\\asistenteia.infrastructure\\externalservices\\ollamaclient.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{002305E3-E14A-F248-D4FD-02F752D02495}|src\\AsistenteIA.Application\\AsistenteIA.Application.csproj|c:\\proyectosnet\\asistenteia\\src\\asistenteia.application\\dtos\\chatdtos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{002305E3-E14A-F248-D4FD-02F752D02495}|src\\AsistenteIA.Application\\AsistenteIA.Application.csproj|solutionrelative:src\\asistenteia.application\\dtos\\chatdtos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FE979C79-0ABB-C8F8-ED58-26CCBB3A7C32}|src\\AsistenteIA.Infrastructure\\AsistenteIA.Infrastructure.csproj|c:\\proyectosnet\\asistenteia\\src\\asistenteia.infrastructure\\services\\routerservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FE979C79-0ABB-C8F8-ED58-26CCBB3A7C32}|src\\AsistenteIA.Infrastructure\\AsistenteIA.Infrastructure.csproj|solutionrelative:src\\asistenteia.infrastructure\\services\\routerservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{002305E3-E14A-F248-D4FD-02F752D02495}|src\\AsistenteIA.Application\\AsistenteIA.Application.csproj|c:\\proyectosnet\\asistenteia\\src\\asistenteia.application\\interfaces\\irouterservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{002305E3-E14A-F248-D4FD-02F752D02495}|src\\AsistenteIA.Application\\AsistenteIA.Application.csproj|solutionrelative:src\\asistenteia.application\\interfaces\\irouterservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{002305E3-E14A-F248-D4FD-02F752D02495}|src\\AsistenteIA.Application\\AsistenteIA.Application.csproj|c:\\proyectosnet\\asistenteia\\src\\asistenteia.application\\dtos\\texttosqldtos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{002305E3-E14A-F248-D4FD-02F752D02495}|src\\AsistenteIA.Application\\AsistenteIA.Application.csproj|solutionrelative:src\\asistenteia.application\\dtos\\texttosqldtos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FE979C79-0ABB-C8F8-ED58-26CCBB3A7C32}|src\\AsistenteIA.Infrastructure\\AsistenteIA.Infrastructure.csproj|c:\\proyectosnet\\asistenteia\\src\\asistenteia.infrastructure\\services\\analisisdocumentoservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FE979C79-0ABB-C8F8-ED58-26CCBB3A7C32}|src\\AsistenteIA.Infrastructure\\AsistenteIA.Infrastructure.csproj|solutionrelative:src\\asistenteia.infrastructure\\services\\analisisdocumentoservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{002305E3-E14A-F248-D4FD-02F752D02495}|src\\AsistenteIA.Application\\AsistenteIA.Application.csproj|c:\\proyectosnet\\asistenteia\\src\\asistenteia.application\\dtos\\documentodtos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{002305E3-E14A-F248-D4FD-02F752D02495}|src\\AsistenteIA.Application\\AsistenteIA.Application.csproj|solutionrelative:src\\asistenteia.application\\dtos\\documentodtos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FE979C79-0ABB-C8F8-ED58-26CCBB3A7C32}|src\\AsistenteIA.Infrastructure\\AsistenteIA.Infrastructure.csproj|c:\\proyectosnet\\asistenteia\\src\\asistenteia.infrastructure\\services\\documentoservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FE979C79-0ABB-C8F8-ED58-26CCBB3A7C32}|src\\AsistenteIA.Infrastructure\\AsistenteIA.Infrastructure.csproj|solutionrelative:src\\asistenteia.infrastructure\\services\\documentoservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3708FA7B-F987-5BE7-C16F-E51BD516EE84}|src\\AsistenteIA.Api\\AsistenteIA.Api.csproj|c:\\proyectosnet\\asistenteia\\src\\asistenteia.api\\controllers\\documentoscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3708FA7B-F987-5BE7-C16F-E51BD516EE84}|src\\AsistenteIA.Api\\AsistenteIA.Api.csproj|solutionrelative:src\\asistenteia.api\\controllers\\documentoscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{002305E3-E14A-F248-D4FD-02F752D02495}|src\\AsistenteIA.Application\\AsistenteIA.Application.csproj|c:\\proyectosnet\\asistenteia\\src\\asistenteia.application\\interfaces\\idocumentoservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{002305E3-E14A-F248-D4FD-02F752D02495}|src\\AsistenteIA.Application\\AsistenteIA.Application.csproj|solutionrelative:src\\asistenteia.application\\interfaces\\idocumentoservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{002305E3-E14A-F248-D4FD-02F752D02495}|src\\AsistenteIA.Application\\AsistenteIA.Application.csproj|c:\\proyectosnet\\asistenteia\\src\\asistenteia.application\\interfaces\\ianalisisdocumentoservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{002305E3-E14A-F248-D4FD-02F752D02495}|src\\AsistenteIA.Application\\AsistenteIA.Application.csproj|solutionrelative:src\\asistenteia.application\\interfaces\\ianalisisdocumentoservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{86FCF096-D15F-831E-B180-F08C17A25CA7}|src\\AsistenteIA.Domain\\AsistenteIA.Domain.csproj|c:\\proyectosnet\\asistenteia\\src\\asistenteia.domain\\entities\\documento.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{86FCF096-D15F-831E-B180-F08C17A25CA7}|src\\AsistenteIA.Domain\\AsistenteIA.Domain.csproj|solutionrelative:src\\asistenteia.domain\\entities\\documento.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{86FCF096-D15F-831E-B180-F08C17A25CA7}|src\\AsistenteIA.Domain\\AsistenteIA.Domain.csproj|c:\\proyectosnet\\asistenteia\\src\\asistenteia.domain\\enums\\estadodocumento.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{86FCF096-D15F-831E-B180-F08C17A25CA7}|src\\AsistenteIA.Domain\\AsistenteIA.Domain.csproj|solutionrelative:src\\asistenteia.domain\\enums\\estadodocumento.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{002305E3-E14A-F248-D4FD-02F752D02495}|src\\AsistenteIA.Application\\AsistenteIA.Application.csproj|c:\\proyectosnet\\asistenteia\\src\\asistenteia.application\\interfaces\\itexttosqlservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{002305E3-E14A-F248-D4FD-02F752D02495}|src\\AsistenteIA.Application\\AsistenteIA.Application.csproj|solutionrelative:src\\asistenteia.application\\interfaces\\itexttosqlservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3708FA7B-F987-5BE7-C16F-E51BD516EE84}|src\\AsistenteIA.Api\\AsistenteIA.Api.csproj|c:\\proyectosnet\\asistenteia\\src\\asistenteia.api\\controllers\\chatcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3708FA7B-F987-5BE7-C16F-E51BD516EE84}|src\\AsistenteIA.Api\\AsistenteIA.Api.csproj|solutionrelative:src\\asistenteia.api\\controllers\\chatcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FE979C79-0ABB-C8F8-ED58-26CCBB3A7C32}|src\\AsistenteIA.Infrastructure\\AsistenteIA.Infrastructure.csproj|c:\\proyectosnet\\asistenteia\\src\\asistenteia.infrastructure\\services\\fuentededatosservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FE979C79-0ABB-C8F8-ED58-26CCBB3A7C32}|src\\AsistenteIA.Infrastructure\\AsistenteIA.Infrastructure.csproj|solutionrelative:src\\asistenteia.infrastructure\\services\\fuentededatosservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{002305E3-E14A-F248-D4FD-02F752D02495}|src\\AsistenteIA.Application\\AsistenteIA.Application.csproj|c:\\proyectosnet\\asistenteia\\src\\asistenteia.application\\interfaces\\ifuentededatosservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{002305E3-E14A-F248-D4FD-02F752D02495}|src\\AsistenteIA.Application\\AsistenteIA.Application.csproj|solutionrelative:src\\asistenteia.application\\interfaces\\ifuentededatosservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FE979C79-0ABB-C8F8-ED58-26CCBB3A7C32}|src\\AsistenteIA.Infrastructure\\AsistenteIA.Infrastructure.csproj|c:\\proyectosnet\\asistenteia\\src\\asistenteia.infrastructure\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FE979C79-0ABB-C8F8-ED58-26CCBB3A7C32}|src\\AsistenteIA.Infrastructure\\AsistenteIA.Infrastructure.csproj|solutionrelative:src\\asistenteia.infrastructure\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3708FA7B-F987-5BE7-C16F-E51BD516EE84}|src\\AsistenteIA.Api\\AsistenteIA.Api.csproj|c:\\proyectosnet\\asistenteia\\src\\asistenteia.api\\controllers\\fuentesdedatoscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3708FA7B-F987-5BE7-C16F-E51BD516EE84}|src\\AsistenteIA.Api\\AsistenteIA.Api.csproj|solutionrelative:src\\asistenteia.api\\controllers\\fuentesdedatoscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{002305E3-E14A-F248-D4FD-02F752D02495}|src\\AsistenteIA.Application\\AsistenteIA.Application.csproj|c:\\proyectosnet\\asistenteia\\src\\asistenteia.application\\services\\sqlseguridadvalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{002305E3-E14A-F248-D4FD-02F752D02495}|src\\AsistenteIA.Application\\AsistenteIA.Application.csproj|solutionrelative:src\\asistenteia.application\\services\\sqlseguridadvalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FE979C79-0ABB-C8F8-ED58-26CCBB3A7C32}|src\\AsistenteIA.Infrastructure\\AsistenteIA.Infrastructure.csproj|c:\\proyectosnet\\asistenteia\\src\\asistenteia.infrastructure\\services\\esquemaservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FE979C79-0ABB-C8F8-ED58-26CCBB3A7C32}|src\\AsistenteIA.Infrastructure\\AsistenteIA.Infrastructure.csproj|solutionrelative:src\\asistenteia.infrastructure\\services\\esquemaservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{002305E3-E14A-F248-D4FD-02F752D02495}|src\\AsistenteIA.Application\\AsistenteIA.Application.csproj|c:\\proyectosnet\\asistenteia\\src\\asistenteia.application\\interfaces\\iesquemaservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{002305E3-E14A-F248-D4FD-02F752D02495}|src\\AsistenteIA.Application\\AsistenteIA.Application.csproj|solutionrelative:src\\asistenteia.application\\interfaces\\iesquemaservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{002305E3-E14A-F248-D4FD-02F752D02495}|src\\AsistenteIA.Application\\AsistenteIA.Application.csproj|c:\\proyectosnet\\asistenteia\\src\\asistenteia.application\\dtos\\fuentededatosdtos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{002305E3-E14A-F248-D4FD-02F752D02495}|src\\AsistenteIA.Application\\AsistenteIA.Application.csproj|solutionrelative:src\\asistenteia.application\\dtos\\fuentededatosdtos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FE979C79-0ABB-C8F8-ED58-26CCBB3A7C32}|src\\AsistenteIA.Infrastructure\\AsistenteIA.Infrastructure.csproj|c:\\proyectosnet\\asistenteia\\src\\asistenteia.infrastructure\\services\\encriptacionservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FE979C79-0ABB-C8F8-ED58-26CCBB3A7C32}|src\\AsistenteIA.Infrastructure\\AsistenteIA.Infrastructure.csproj|solutionrelative:src\\asistenteia.infrastructure\\services\\encriptacionservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{002305E3-E14A-F248-D4FD-02F752D02495}|src\\AsistenteIA.Application\\AsistenteIA.Application.csproj|c:\\proyectosnet\\asistenteia\\src\\asistenteia.application\\interfaces\\iencriptacionservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{002305E3-E14A-F248-D4FD-02F752D02495}|src\\AsistenteIA.Application\\AsistenteIA.Application.csproj|solutionrelative:src\\asistenteia.application\\interfaces\\iencriptacionservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{86FCF096-D15F-831E-B180-F08C17A25CA7}|src\\AsistenteIA.Domain\\AsistenteIA.Domain.csproj|c:\\proyectosnet\\asistenteia\\src\\asistenteia.domain\\entities\\fuentededatosdepartamento.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{86FCF096-D15F-831E-B180-F08C17A25CA7}|src\\AsistenteIA.Domain\\AsistenteIA.Domain.csproj|solutionrelative:src\\asistenteia.domain\\entities\\fuentededatosdepartamento.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{86FCF096-D15F-831E-B180-F08C17A25CA7}|src\\AsistenteIA.Domain\\AsistenteIA.Domain.csproj|c:\\proyectosnet\\asistenteia\\src\\asistenteia.domain\\entities\\fuentededatos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{86FCF096-D15F-831E-B180-F08C17A25CA7}|src\\AsistenteIA.Domain\\AsistenteIA.Domain.csproj|solutionrelative:src\\asistenteia.domain\\entities\\fuentededatos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{86FCF096-D15F-831E-B180-F08C17A25CA7}|src\\AsistenteIA.Domain\\AsistenteIA.Domain.csproj|c:\\proyectosnet\\asistenteia\\src\\asistenteia.domain\\enums\\motorbasedatos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{86FCF096-D15F-831E-B180-F08C17A25CA7}|src\\AsistenteIA.Domain\\AsistenteIA.Domain.csproj|solutionrelative:src\\asistenteia.domain\\enums\\motorbasedatos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 6,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\ProyectosNet\\AsistenteIA\\src\\AsistenteIA.Api\\Program.cs",
+              "RelativeDocumentMoniker": "src\\AsistenteIA.Api\\Program.cs",
+              "ToolTip": "C:\\ProyectosNet\\AsistenteIA\\src\\AsistenteIA.Api\\Program.cs",
+              "RelativeToolTip": "src\\AsistenteIA.Api\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB0AAAA5AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-09-30T21:10:23.655Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "IOllamaClient.cs",
+              "DocumentMoniker": "C:\\ProyectosNet\\AsistenteIA\\src\\AsistenteIA.Application\\Services\\IOllamaClient.cs",
+              "RelativeDocumentMoniker": "src\\AsistenteIA.Application\\Services\\IOllamaClient.cs",
+              "ToolTip": "C:\\ProyectosNet\\AsistenteIA\\src\\AsistenteIA.Application\\Services\\IOllamaClient.cs",
+              "RelativeToolTip": "src\\AsistenteIA.Application\\Services\\IOllamaClient.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-10-01T21:42:24.396Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "OllamaClient.cs",
+              "DocumentMoniker": "C:\\ProyectosNet\\AsistenteIA\\src\\AsistenteIA.Infrastructure\\ExternalServices\\OllamaClient.cs",
+              "RelativeDocumentMoniker": "src\\AsistenteIA.Infrastructure\\ExternalServices\\OllamaClient.cs",
+              "ToolTip": "C:\\ProyectosNet\\AsistenteIA\\src\\AsistenteIA.Infrastructure\\ExternalServices\\OllamaClient.cs",
+              "RelativeToolTip": "src\\AsistenteIA.Infrastructure\\ExternalServices\\OllamaClient.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAvwAgAAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-10-01T21:43:02.348Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "RouterService.cs",
+              "DocumentMoniker": "C:\\ProyectosNet\\AsistenteIA\\src\\AsistenteIA.Infrastructure\\Services\\RouterService.cs",
+              "RelativeDocumentMoniker": "src\\AsistenteIA.Infrastructure\\Services\\RouterService.cs",
+              "ToolTip": "C:\\ProyectosNet\\AsistenteIA\\src\\AsistenteIA.Infrastructure\\Services\\RouterService.cs",
+              "RelativeToolTip": "src\\AsistenteIA.Infrastructure\\Services\\RouterService.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAQwEEAAAAzAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-10-01T13:49:59.249Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "ChatService.cs",
+              "DocumentMoniker": "C:\\ProyectosNet\\AsistenteIA\\src\\AsistenteIA.Infrastructure\\Services\\ChatService.cs",
+              "RelativeDocumentMoniker": "src\\AsistenteIA.Infrastructure\\Services\\ChatService.cs",
+              "ToolTip": "C:\\ProyectosNet\\AsistenteIA\\src\\AsistenteIA.Infrastructure\\Services\\ChatService.cs*",
+              "RelativeToolTip": "src\\AsistenteIA.Infrastructure\\Services\\ChatService.cs*",
+              "ViewState": "AgIAAN8BAAAAAAAAAAAtwPABAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-10-01T13:51:35.226Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "TextToSqlService.cs",
+              "DocumentMoniker": "C:\\ProyectosNet\\AsistenteIA\\src\\AsistenteIA.Infrastructure\\Services\\TextToSqlService.cs",
+              "RelativeDocumentMoniker": "src\\AsistenteIA.Infrastructure\\Services\\TextToSqlService.cs",
+              "ToolTip": "C:\\ProyectosNet\\AsistenteIA\\src\\AsistenteIA.Infrastructure\\Services\\TextToSqlService.cs*",
+              "RelativeToolTip": "src\\AsistenteIA.Infrastructure\\Services\\TextToSqlService.cs*",
+              "ViewState": "AgIAAEMAAAAAAAAAAIAwwFsAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-09-30T21:22:46.589Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "TextToSqlDTOs.cs",
+              "DocumentMoniker": "C:\\ProyectosNet\\AsistenteIA\\src\\AsistenteIA.Application\\DTOs\\TextToSqlDTOs.cs",
+              "RelativeDocumentMoniker": "src\\AsistenteIA.Application\\DTOs\\TextToSqlDTOs.cs",
+              "ToolTip": "C:\\ProyectosNet\\AsistenteIA\\src\\AsistenteIA.Application\\DTOs\\TextToSqlDTOs.cs",
+              "RelativeToolTip": "src\\AsistenteIA.Application\\DTOs\\TextToSqlDTOs.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAACAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-09-30T21:20:56.285Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "IRouterService.cs",
+              "DocumentMoniker": "C:\\ProyectosNet\\AsistenteIA\\src\\AsistenteIA.Application\\Interfaces\\IRouterService.cs",
+              "RelativeDocumentMoniker": "src\\AsistenteIA.Application\\Interfaces\\IRouterService.cs",
+              "ToolTip": "C:\\ProyectosNet\\AsistenteIA\\src\\AsistenteIA.Application\\Interfaces\\IRouterService.cs",
+              "RelativeToolTip": "src\\AsistenteIA.Application\\Interfaces\\IRouterService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-10-01T13:49:30.708Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\ProyectosNet\\AsistenteIA\\src\\AsistenteIA.Api\\appsettings.json",
+              "RelativeDocumentMoniker": "src\\AsistenteIA.Api\\appsettings.json",
+              "ToolTip": "C:\\ProyectosNet\\AsistenteIA\\src\\AsistenteIA.Api\\appsettings.json*",
+              "RelativeToolTip": "src\\AsistenteIA.Api\\appsettings.json*",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-09-30T21:05:42.829Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "OllamaWarmupService.cs",
+              "DocumentMoniker": "C:\\ProyectosNet\\AsistenteIA\\src\\AsistenteIA.Api\\OllamaWarmupService.cs",
+              "RelativeDocumentMoniker": "src\\AsistenteIA.Api\\OllamaWarmupService.cs",
+              "ToolTip": "C:\\ProyectosNet\\AsistenteIA\\src\\AsistenteIA.Api\\OllamaWarmupService.cs",
+              "RelativeToolTip": "src\\AsistenteIA.Api\\OllamaWarmupService.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAYwB0AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-10-15T21:03:13.361Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "ChatDTOs.cs",
+              "DocumentMoniker": "C:\\ProyectosNet\\AsistenteIA\\src\\AsistenteIA.Application\\DTOs\\ChatDTOs.cs",
+              "RelativeDocumentMoniker": "src\\AsistenteIA.Application\\DTOs\\ChatDTOs.cs",
+              "ToolTip": "C:\\ProyectosNet\\AsistenteIA\\src\\AsistenteIA.Application\\DTOs\\ChatDTOs.cs",
+              "RelativeToolTip": "src\\AsistenteIA.Application\\DTOs\\ChatDTOs.cs",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAYwBoAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-10-01T13:47:36.495Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "AnalisisDocumentoService.cs",
+              "DocumentMoniker": "C:\\ProyectosNet\\AsistenteIA\\src\\AsistenteIA.Infrastructure\\Services\\AnalisisDocumentoService.cs",
+              "RelativeDocumentMoniker": "src\\AsistenteIA.Infrastructure\\Services\\AnalisisDocumentoService.cs",
+              "ToolTip": "C:\\ProyectosNet\\AsistenteIA\\src\\AsistenteIA.Infrastructure\\Services\\AnalisisDocumentoService.cs",
+              "RelativeToolTip": "src\\AsistenteIA.Infrastructure\\Services\\AnalisisDocumentoService.cs",
+              "ViewState": "AgIAAEsAAAAAAAAAAAAowFUAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-10-07T16:08:09.944Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "Documento.cs",
+              "DocumentMoniker": "C:\\ProyectosNet\\AsistenteIA\\src\\AsistenteIA.Domain\\Entities\\Documento.cs",
+              "RelativeDocumentMoniker": "src\\AsistenteIA.Domain\\Entities\\Documento.cs",
+              "ToolTip": "C:\\ProyectosNet\\AsistenteIA\\src\\AsistenteIA.Domain\\Entities\\Documento.cs",
+              "RelativeToolTip": "src\\AsistenteIA.Domain\\Entities\\Documento.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAkwBoAAABgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-10-07T16:06:01.383Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "DocumentoDTOs.cs",
+              "DocumentMoniker": "C:\\ProyectosNet\\AsistenteIA\\src\\AsistenteIA.Application\\DTOs\\DocumentoDTOs.cs",
+              "RelativeDocumentMoniker": "src\\AsistenteIA.Application\\DTOs\\DocumentoDTOs.cs",
+              "ToolTip": "C:\\ProyectosNet\\AsistenteIA\\src\\AsistenteIA.Application\\DTOs\\DocumentoDTOs.cs",
+              "RelativeToolTip": "src\\AsistenteIA.Application\\DTOs\\DocumentoDTOs.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAABgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-10-07T16:06:36.031Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "IAnalisisDocumentoService.cs",
+              "DocumentMoniker": "C:\\ProyectosNet\\AsistenteIA\\src\\AsistenteIA.Application\\Interfaces\\IAnalisisDocumentoService.cs",
+              "RelativeDocumentMoniker": "src\\AsistenteIA.Application\\Interfaces\\IAnalisisDocumentoService.cs",
+              "ToolTip": "C:\\ProyectosNet\\AsistenteIA\\src\\AsistenteIA.Application\\Interfaces\\IAnalisisDocumentoService.cs",
+              "RelativeToolTip": "src\\AsistenteIA.Application\\Interfaces\\IAnalisisDocumentoService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-10-07T16:07:29.069Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "DocumentoService.cs",
+              "DocumentMoniker": "C:\\ProyectosNet\\AsistenteIA\\src\\AsistenteIA.Infrastructure\\Services\\DocumentoService.cs",
+              "RelativeDocumentMoniker": "src\\AsistenteIA.Infrastructure\\Services\\DocumentoService.cs",
+              "ToolTip": "C:\\ProyectosNet\\AsistenteIA\\src\\AsistenteIA.Infrastructure\\Services\\DocumentoService.cs",
+              "RelativeToolTip": "src\\AsistenteIA.Infrastructure\\Services\\DocumentoService.cs",
+              "ViewState": "AgIAABcAAAAAAAAAAAAlwCYAAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-10-07T16:08:58.547Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "IDocumentoService.cs",
+              "DocumentMoniker": "C:\\ProyectosNet\\AsistenteIA\\src\\AsistenteIA.Application\\Interfaces\\IDocumentoService.cs",
+              "RelativeDocumentMoniker": "src\\AsistenteIA.Application\\Interfaces\\IDocumentoService.cs",
+              "ToolTip": "C:\\ProyectosNet\\AsistenteIA\\src\\AsistenteIA.Application\\Interfaces\\IDocumentoService.cs",
+              "RelativeToolTip": "src\\AsistenteIA.Application\\Interfaces\\IDocumentoService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAoAAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-10-07T16:10:45.983Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "DocumentosController.cs",
+              "DocumentMoniker": "C:\\ProyectosNet\\AsistenteIA\\src\\AsistenteIA.Api\\Controllers\\DocumentosController.cs",
+              "RelativeDocumentMoniker": "src\\AsistenteIA.Api\\Controllers\\DocumentosController.cs",
+              "ToolTip": "C:\\ProyectosNet\\AsistenteIA\\src\\AsistenteIA.Api\\Controllers\\DocumentosController.cs",
+              "RelativeToolTip": "src\\AsistenteIA.Api\\Controllers\\DocumentosController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAHIAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-10-07T16:13:34.845Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "EstadoDocumento.cs",
+              "DocumentMoniker": "C:\\ProyectosNet\\AsistenteIA\\src\\AsistenteIA.Domain\\Enums\\EstadoDocumento.cs",
+              "RelativeDocumentMoniker": "src\\AsistenteIA.Domain\\Enums\\EstadoDocumento.cs",
+              "ToolTip": "C:\\ProyectosNet\\AsistenteIA\\src\\AsistenteIA.Domain\\Enums\\EstadoDocumento.cs",
+              "RelativeToolTip": "src\\AsistenteIA.Domain\\Enums\\EstadoDocumento.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-10-07T16:05:35.778Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "FuentesDeDatosController.cs",
+              "DocumentMoniker": "C:\\ProyectosNet\\AsistenteIA\\src\\AsistenteIA.Api\\Controllers\\FuentesDeDatosController.cs",
+              "RelativeDocumentMoniker": "src\\AsistenteIA.Api\\Controllers\\FuentesDeDatosController.cs",
+              "ToolTip": "C:\\ProyectosNet\\AsistenteIA\\src\\AsistenteIA.Api\\Controllers\\FuentesDeDatosController.cs",
+              "RelativeToolTip": "src\\AsistenteIA.Api\\Controllers\\FuentesDeDatosController.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAABwAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-09-30T21:10:51.755Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "ITextToSqlService.cs",
+              "DocumentMoniker": "C:\\ProyectosNet\\AsistenteIA\\src\\AsistenteIA.Application\\Interfaces\\ITextToSqlService.cs",
+              "RelativeDocumentMoniker": "src\\AsistenteIA.Application\\Interfaces\\ITextToSqlService.cs",
+              "ToolTip": "C:\\ProyectosNet\\AsistenteIA\\src\\AsistenteIA.Application\\Interfaces\\ITextToSqlService.cs",
+              "RelativeToolTip": "src\\AsistenteIA.Application\\Interfaces\\ITextToSqlService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAcAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-09-30T21:22:25.538Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "IFuenteDeDatosService.cs",
+              "DocumentMoniker": "C:\\ProyectosNet\\AsistenteIA\\src\\AsistenteIA.Application\\Interfaces\\IFuenteDeDatosService.cs",
+              "RelativeDocumentMoniker": "src\\AsistenteIA.Application\\Interfaces\\IFuenteDeDatosService.cs",
+              "ToolTip": "C:\\ProyectosNet\\AsistenteIA\\src\\AsistenteIA.Application\\Interfaces\\IFuenteDeDatosService.cs",
+              "RelativeToolTip": "src\\AsistenteIA.Application\\Interfaces\\IFuenteDeDatosService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAABUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-09-30T21:08:19.08Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "ChatController.cs",
+              "DocumentMoniker": "C:\\ProyectosNet\\AsistenteIA\\src\\AsistenteIA.Api\\Controllers\\ChatController.cs",
+              "RelativeDocumentMoniker": "src\\AsistenteIA.Api\\Controllers\\ChatController.cs",
+              "ToolTip": "C:\\ProyectosNet\\AsistenteIA\\src\\AsistenteIA.Api\\Controllers\\ChatController.cs",
+              "RelativeToolTip": "src\\AsistenteIA.Api\\Controllers\\ChatController.cs",
+              "ViewState": "AgIAADQAAAAAAAAAAAApwEgAAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-10-01T14:20:08.504Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "FuenteDeDatosService.cs",
+              "DocumentMoniker": "C:\\ProyectosNet\\AsistenteIA\\src\\AsistenteIA.Infrastructure\\Services\\FuenteDeDatosService.cs",
+              "RelativeDocumentMoniker": "src\\AsistenteIA.Infrastructure\\Services\\FuenteDeDatosService.cs",
+              "ToolTip": "C:\\ProyectosNet\\AsistenteIA\\src\\AsistenteIA.Infrastructure\\Services\\FuenteDeDatosService.cs",
+              "RelativeToolTip": "src\\AsistenteIA.Infrastructure\\Services\\FuenteDeDatosService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAIEAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-09-30T21:08:47.134Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "SqlSeguridadValidator.cs",
+              "DocumentMoniker": "C:\\ProyectosNet\\AsistenteIA\\src\\AsistenteIA.Application\\Services\\SqlSeguridadValidator.cs",
+              "RelativeDocumentMoniker": "src\\AsistenteIA.Application\\Services\\SqlSeguridadValidator.cs",
+              "ToolTip": "C:\\ProyectosNet\\AsistenteIA\\src\\AsistenteIA.Application\\Services\\SqlSeguridadValidator.cs",
+              "RelativeToolTip": "src\\AsistenteIA.Application\\Services\\SqlSeguridadValidator.cs",
+              "ViewState": "AgIAABsAAAAAAAAAAAAowDwAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-09-30T21:21:17.326Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "AppDbContext.cs",
+              "DocumentMoniker": "C:\\ProyectosNet\\AsistenteIA\\src\\AsistenteIA.Infrastructure\\Data\\AppDbContext.cs",
+              "RelativeDocumentMoniker": "src\\AsistenteIA.Infrastructure\\Data\\AppDbContext.cs",
+              "ToolTip": "C:\\ProyectosNet\\AsistenteIA\\src\\AsistenteIA.Infrastructure\\Data\\AppDbContext.cs",
+              "RelativeToolTip": "src\\AsistenteIA.Infrastructure\\Data\\AppDbContext.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAvwA8AAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-09-30T21:09:45.121Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "EsquemaService.cs",
+              "DocumentMoniker": "C:\\ProyectosNet\\AsistenteIA\\src\\AsistenteIA.Infrastructure\\Services\\EsquemaService.cs",
+              "RelativeDocumentMoniker": "src\\AsistenteIA.Infrastructure\\Services\\EsquemaService.cs",
+              "ToolTip": "C:\\ProyectosNet\\AsistenteIA\\src\\AsistenteIA.Infrastructure\\Services\\EsquemaService.cs",
+              "RelativeToolTip": "src\\AsistenteIA.Infrastructure\\Services\\EsquemaService.cs",
+              "ViewState": "AgIAABkAAAAAAAAAAAAQwCoAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-09-30T21:07:21.833Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "IEsquemaService.cs",
+              "DocumentMoniker": "C:\\ProyectosNet\\AsistenteIA\\src\\AsistenteIA.Application\\Interfaces\\IEsquemaService.cs",
+              "RelativeDocumentMoniker": "src\\AsistenteIA.Application\\Interfaces\\IEsquemaService.cs",
+              "ToolTip": "C:\\ProyectosNet\\AsistenteIA\\src\\AsistenteIA.Application\\Interfaces\\IEsquemaService.cs",
+              "RelativeToolTip": "src\\AsistenteIA.Application\\Interfaces\\IEsquemaService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-09-30T21:06:56.302Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "FuenteDeDatosDTOs.cs",
+              "DocumentMoniker": "C:\\ProyectosNet\\AsistenteIA\\src\\AsistenteIA.Application\\DTOs\\FuenteDeDatosDTOs.cs",
+              "RelativeDocumentMoniker": "src\\AsistenteIA.Application\\DTOs\\FuenteDeDatosDTOs.cs",
+              "ToolTip": "C:\\ProyectosNet\\AsistenteIA\\src\\AsistenteIA.Application\\DTOs\\FuenteDeDatosDTOs.cs",
+              "RelativeToolTip": "src\\AsistenteIA.Application\\DTOs\\FuenteDeDatosDTOs.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAACAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-09-30T21:06:39.132Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "EncriptacionService.cs",
+              "DocumentMoniker": "C:\\ProyectosNet\\AsistenteIA\\src\\AsistenteIA.Infrastructure\\Services\\EncriptacionService.cs",
+              "RelativeDocumentMoniker": "src\\AsistenteIA.Infrastructure\\Services\\EncriptacionService.cs",
+              "ToolTip": "C:\\ProyectosNet\\AsistenteIA\\src\\AsistenteIA.Infrastructure\\Services\\EncriptacionService.cs",
+              "RelativeToolTip": "src\\AsistenteIA.Infrastructure\\Services\\EncriptacionService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADcAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-09-30T21:03:58.05Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "IEncriptacionService.cs",
+              "DocumentMoniker": "C:\\ProyectosNet\\AsistenteIA\\src\\AsistenteIA.Application\\Interfaces\\IEncriptacionService.cs",
+              "RelativeDocumentMoniker": "src\\AsistenteIA.Application\\Interfaces\\IEncriptacionService.cs",
+              "ToolTip": "C:\\ProyectosNet\\AsistenteIA\\src\\AsistenteIA.Application\\Interfaces\\IEncriptacionService.cs",
+              "RelativeToolTip": "src\\AsistenteIA.Application\\Interfaces\\IEncriptacionService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-09-30T21:03:27.395Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "FuenteDeDatosDepartamento.cs",
+              "DocumentMoniker": "C:\\ProyectosNet\\AsistenteIA\\src\\AsistenteIA.Domain\\Entities\\FuenteDeDatosDepartamento.cs",
+              "RelativeDocumentMoniker": "src\\AsistenteIA.Domain\\Entities\\FuenteDeDatosDepartamento.cs",
+              "ToolTip": "C:\\ProyectosNet\\AsistenteIA\\src\\AsistenteIA.Domain\\Entities\\FuenteDeDatosDepartamento.cs",
+              "RelativeToolTip": "src\\AsistenteIA.Domain\\Entities\\FuenteDeDatosDepartamento.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-09-30T21:02:28.888Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "FuenteDeDatos.cs",
+              "DocumentMoniker": "C:\\ProyectosNet\\AsistenteIA\\src\\AsistenteIA.Domain\\Entities\\FuenteDeDatos.cs",
+              "RelativeDocumentMoniker": "src\\AsistenteIA.Domain\\Entities\\FuenteDeDatos.cs",
+              "ToolTip": "C:\\ProyectosNet\\AsistenteIA\\src\\AsistenteIA.Domain\\Entities\\FuenteDeDatos.cs",
+              "RelativeToolTip": "src\\AsistenteIA.Domain\\Entities\\FuenteDeDatos.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-09-30T21:02:07.538Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "MotorBaseDatos.cs",
+              "DocumentMoniker": "C:\\ProyectosNet\\AsistenteIA\\src\\AsistenteIA.Domain\\Enums\\MotorBaseDatos.cs",
+              "RelativeDocumentMoniker": "src\\AsistenteIA.Domain\\Enums\\MotorBaseDatos.cs",
+              "ToolTip": "C:\\ProyectosNet\\AsistenteIA\\src\\AsistenteIA.Domain\\Enums\\MotorBaseDatos.cs",
+              "RelativeToolTip": "src\\AsistenteIA.Domain\\Enums\\MotorBaseDatos.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-09-30T21:01:43.577Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

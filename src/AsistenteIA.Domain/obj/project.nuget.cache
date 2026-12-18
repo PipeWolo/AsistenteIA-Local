@@ -1,0 +1,10 @@
+{
+  "version": 2,
+  "dgSpecHash": "6Tkm1QhJMsc=",
+  "success": true,
+  "projectFilePath": "C:\\ProyectosNet\\AsistenteIA\\src\\AsistenteIA.Domain\\AsistenteIA.Domain.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\Felipe\\.nuget\\packages\\pdfpig\\0.1.16\\pdfpig.0.1.16.nupkg.sha512"
+  ],
+  "logs": []
+}

@@ -1,0 +1,13 @@
+C:\ProyectosNet\AsistenteIA\src\AsistenteIA.Domain\bin\Debug\net10.0\AsistenteIA.Domain.deps.json
+C:\ProyectosNet\AsistenteIA\src\AsistenteIA.Domain\bin\Debug\net10.0\AsistenteIA.Domain.dll
+C:\ProyectosNet\AsistenteIA\src\AsistenteIA.Domain\bin\Debug\net10.0\AsistenteIA.Domain.pdb
+C:\ProyectosNet\AsistenteIA\src\AsistenteIA.Domain\obj\Debug\net10.0\AsistenteIA.Domain.csproj.AssemblyReference.cache
+C:\ProyectosNet\AsistenteIA\src\AsistenteIA.Domain\obj\Debug\net10.0\AsistenteIA.Domain.GeneratedMSBuildEditorConfig.editorconfig
+C:\ProyectosNet\AsistenteIA\src\AsistenteIA.Domain\obj\Debug\net10.0\AsistenteIA.Domain.AssemblyInfoInputs.cache
+C:\ProyectosNet\AsistenteIA\src\AsistenteIA.Domain\obj\Debug\net10.0\AsistenteIA.Domain.AssemblyInfo.cs
+C:\ProyectosNet\AsistenteIA\src\AsistenteIA.Domain\obj\Debug\net10.0\AsistenteIA.Domain.csproj.CoreCompileInputs.cache
+C:\ProyectosNet\AsistenteIA\src\AsistenteIA.Domain\obj\Debug\net10.0\AsistenteIA.Domain.dll
+C:\ProyectosNet\AsistenteIA\src\AsistenteIA.Domain\obj\Debug\net10.0\refint\AsistenteIA.Domain.dll
+C:\ProyectosNet\AsistenteIA\src\AsistenteIA.Domain\obj\Debug\net10.0\AsistenteIA.Domain.pdb
+C:\ProyectosNet\AsistenteIA\src\AsistenteIA.Domain\obj\Debug\net10.0\ref\AsistenteIA.Domain.dll
+C:\ProyectosNet\AsistenteIA\src\AsistenteIA.Domain\obj\Debug\net10.0\Asistent.6FC0FA6D.Up2Date

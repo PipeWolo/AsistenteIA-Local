@@ -1,0 +1,29 @@
+
+# Visual Studio / .NET
+.vs/
+[Bb]in/
+[Oo]bj/
+*.user
+*.suo
+*.cache
+
+# Configuración sensible
+appsettings.Development.json
+appsettings.Production.json
+.env
+.env.*
+!.env.example
+!appsettings.example.json
+
+# Node / React
+node_modules/
+dist/
+.vite/
+
+# Logs
+*.log
+logs/
+
+# Sistema operativo
+.DS_Store
+Thumbs.db

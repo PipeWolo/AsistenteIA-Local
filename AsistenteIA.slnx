@@ -1,0 +1,8 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/AsistenteIA.Api/AsistenteIA.Api.csproj" />
+    <Project Path="src/AsistenteIA.Application/AsistenteIA.Application.csproj" />
+    <Project Path="src/AsistenteIA.Domain/AsistenteIA.Domain.csproj" />
+    <Project Path="src/AsistenteIA.Infrastructure/AsistenteIA.Infrastructure.csproj" />
+  </Folder>
+</Solution>
